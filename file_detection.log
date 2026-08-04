@@ -1,0 +1,3 @@
+timestamp,type,filename,label,confidence,prob_fake
+2026-04-17T16:34:31.555120+00:00,file_upload,mixkit-cartoon-voice-laugh-343.wav,FAKE,0.9973108768463135,0.9973108768463135
+2026-04-17T16:49:28.452857+00:00,file_upload,WhatsApp Audio 2025-08-08 at 10.25.46 PM.wav,REAL,0.998829185962677,0.0011708311503753066

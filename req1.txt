@@ -1,0 +1,10 @@
+streamlit
+numpy
+pandas
+sounddevice
+streamlit-autorefresh
+joblib
+matplotlib
+fpdf2
+plotly
+pydub

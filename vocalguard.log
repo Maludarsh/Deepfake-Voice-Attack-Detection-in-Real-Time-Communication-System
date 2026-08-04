@@ -1,0 +1,68 @@
+2026-04-17 22:02:45,819 - __main__ - INFO - ✅ Model loaded successfully
+2026-04-17 22:02:55,250 - __main__ - INFO - 🎤 Live detection started successfully
+2026-04-17 22:03:13,090 - __main__ - INFO - 🛑 Live detection stopped
+2026-04-17 22:04:02,498 - __main__ - INFO - 🔍 File monitor started - monitoring: data/monitored
+2026-04-17 22:04:16,706 - __main__ - INFO - 🛑 File monitoring stopped
+2026-04-17 22:04:31,556 - __main__ - INFO - 📊 Detection Event - Type: file_upload, File: mixkit-cartoon-voice-laugh-343.wav, Label: FAKE, Confidence: 1.00
+2026-04-17 22:04:51,746 - __main__ - INFO - 🎤 Live detection started successfully
+2026-04-17 22:05:02,550 - __main__ - INFO - 🛑 Live detection stopped
+2026-04-17 22:12:12,513 - __main__ - INFO - ✅ Model loaded successfully
+2026-04-17 22:12:28,870 - __main__ - INFO - Live detection started successfully
+2026-04-17 22:12:46,483 - __main__ - INFO - Live detection stopped
+2026-04-17 22:17:29,255 - __main__ - INFO - ✅ Model loaded successfully
+2026-04-17 22:17:32,149 - __main__ - INFO - Live detection started successfully
+2026-04-17 22:17:57,019 - __main__ - INFO - Live detection stopped
+2026-04-17 22:19:28,456 - __main__ - INFO - 📊 Detection Event - Type: file_upload, File: WhatsApp Audio 2025-08-08 at 10.25.46 PM.wav, Label: REAL, Confidence: 1.00
+2026-04-17 22:20:30,674 - __main__ - INFO - ✅ Model loaded successfully
+2026-04-17 22:22:21,476 - __main__ - INFO - Live detection started successfully
+2026-04-17 22:22:46,224 - __main__ - INFO - Live detection stopped
+2026-04-17 22:29:47,482 - __main__ - INFO - Model loaded successfully
+2026-04-17 22:29:53,975 - __main__ - INFO - Live detection started successfully
+2026-04-17 22:30:05,475 - __main__ - INFO - Live detection stopped
+2026-04-17 22:30:49,759 - __main__ - INFO - Live detection started successfully
+2026-04-17 22:30:55,292 - __main__ - INFO - Live detection stopped
+2026-04-17 22:31:25,106 - __main__ - INFO - Live detection started successfully
+2026-04-17 22:31:29,451 - __main__ - INFO - Live detection stopped
+2026-04-17 22:32:05,416 - __main__ - INFO - Live detection started successfully
+2026-04-17 22:32:07,187 - __main__ - INFO - Live detection stopped
+2026-04-17 22:36:06,448 - __main__ - INFO - Model loaded successfully
+2026-04-17 22:36:15,333 - __main__ - INFO - Live detection started successfully
+2026-04-17 22:36:16,479 - __main__ - ERROR - Live detection error: 'NoneType' object has no attribute 'empty'
+2026-04-17 22:36:21,725 - __main__ - INFO - Live detection stopped
+2026-04-18 09:35:40,693 - __main__ - INFO - Model loaded successfully
+2026-04-18 09:35:45,051 - __main__ - INFO - Live detection started successfully
+2026-04-18 09:35:46,222 - __main__ - ERROR - Live detection error: 'NoneType' object has no attribute 'empty'
+2026-04-18 09:35:49,502 - __main__ - INFO - Live detection stopped
+2026-04-18 09:40:31,516 - __main__ - INFO - Live detection started successfully
+2026-04-18 09:40:32,730 - __main__ - ERROR - Live detection error: 'NoneType' object has no attribute 'empty'
+2026-04-18 09:40:39,591 - __main__ - INFO - Live detection stopped
+2026-04-18 09:41:09,682 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.64
+2026-04-18 09:41:10,336 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.63
+2026-04-18 09:41:10,914 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.64
+2026-04-18 09:41:11,466 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.64
+2026-04-18 09:41:12,052 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.64
+2026-04-18 09:45:01,620 - __main__ - INFO - Model loaded successfully
+2026-04-18 09:46:13,296 - __main__ - INFO - Model loaded successfully
+2026-04-18 09:46:17,292 - __main__ - INFO - Live detection started successfully
+2026-04-18 09:46:18,493 - __main__ - ERROR - Live detection error: 'NoneType' object has no attribute 'empty'
+2026-04-18 09:46:36,717 - __main__ - INFO - Live detection stopped
+2026-04-18 09:48:09,455 - __main__ - INFO - Model loaded successfully
+2026-04-18 09:48:13,567 - __main__ - INFO - Live detection started successfully
+2026-04-18 09:48:14,787 - __main__ - ERROR - Live detection error: 'NoneType' object has no attribute 'empty'
+2026-04-18 09:48:17,617 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.97
+2026-04-18 09:48:17,918 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.97
+2026-04-18 09:48:18,378 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.65
+2026-04-18 09:48:38,456 - __main__ - INFO - Live detection stopped
+2026-04-18 09:49:20,699 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.65
+2026-04-18 09:49:20,817 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.68
+2026-04-18 09:49:21,064 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.75
+2026-04-18 09:49:21,559 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.79
+2026-04-18 09:49:21,613 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.83
+2026-04-18 09:49:21,756 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.83
+2026-04-18 09:49:22,443 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.72
+2026-04-18 09:49:22,503 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.73
+2026-04-18 09:49:22,571 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.82
+2026-04-18 10:30:53,084 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.69
+2026-04-18 10:30:53,204 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.73
+2026-04-18 10:30:53,877 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.60
+2026-04-18 10:30:54,048 - __main__ - INFO - Detection Event - Type: live, File: microphone_input, Label: FAKE, Confidence: 0.65

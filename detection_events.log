@@ -1,0 +1,188 @@
+2026-04-17 22:36:55,840 | INFO | All runtime detectors stopped.
+2026-04-17 22:36:55,842 | INFO | File monitor started at: C:\Users\malud\Downloads\working\data\monitored
+2026-04-17 22:36:55,843 | INFO | All runtime detectors started.
+2026-04-17 22:36:55,843 | INFO | Live detector started on microphone.
+2026-04-17 22:36:56,889 | INFO | LIVE | microphone | label=FAKE | score=0.6225 | conf=0.0374 | raw=FAKE:0.622
+2026-04-17 22:36:57,892 | INFO | LIVE | microphone | label=FAKE | score=0.6212 | conf=0.0354 | raw=FAKE:0.620
+2026-04-17 22:36:58,889 | INFO | LIVE | microphone | label=FAKE | score=0.6218 | conf=0.0363 | raw=FAKE:0.623
+2026-04-17 22:36:59,893 | INFO | LIVE | microphone | label=FAKE | score=0.6214 | conf=0.0356 | raw=FAKE:0.620
+2026-04-17 22:37:00,888 | INFO | LIVE | microphone | label=FAKE | score=0.6217 | conf=0.0361 | raw=FAKE:0.623
+2026-04-17 22:37:01,849 | INFO | File monitor stopped.
+2026-04-17 22:37:01,890 | INFO | LIVE | microphone | label=FAKE | score=0.6214 | conf=0.0357 | raw=FAKE:0.620
+2026-04-17 22:37:02,907 | INFO | All runtime detectors stopped.
+2026-04-17 22:40:28,803 | INFO | All runtime detectors stopped.
+2026-04-17 22:40:28,804 | INFO | File monitor started at: C:\Users\malud\Downloads\working\data\monitored
+2026-04-17 22:40:28,805 | INFO | Live detector started on microphone.
+2026-04-17 22:40:28,807 | INFO | All runtime detectors started.
+2026-04-17 22:40:32,716 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:33,733 | WARNING | Microphone status: input overflow
+2026-04-17 22:40:33,747 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:34,746 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:35,747 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:36,744 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:37,749 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:38,743 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:39,750 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:40,744 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:41,752 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:42,745 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:43,745 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:44,743 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:45,747 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:46,742 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:47,743 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:48,741 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:49,746 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:50,747 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:51,747 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:52,743 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:53,742 | INFO | LIVE | microphone | label=FAKE | score=0.8300 | conf=0.6600 | raw=FAKE:0.830 rms=0.0000
+2026-04-17 22:40:54,830 | INFO | File monitor stopped.
+2026-04-17 22:40:54,836 | INFO | All runtime detectors stopped.
+2026-04-17 22:47:10,326 | INFO | All runtime detectors stopped.
+2026-04-17 22:47:10,328 | INFO | File monitor started at: C:\Users\malud\Downloads\working\data\monitored
+2026-04-17 22:47:10,330 | INFO | Live detector started on microphone.
+2026-04-17 22:47:10,330 | INFO | All runtime detectors started.
+2026-04-17 22:47:13,568 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | raw=FAKE:1.000 rms=0.0000
+2026-04-17 22:47:14,565 | WARNING | Microphone status: input overflow
+2026-04-17 22:47:14,588 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | raw=FAKE:1.000 rms=0.0000
+2026-04-17 22:47:15,579 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | raw=FAKE:1.000 rms=0.0000
+2026-04-17 22:47:16,586 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | raw=FAKE:1.000 rms=0.0000
+2026-04-17 22:47:17,585 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | raw=FAKE:1.000 rms=0.0000
+2026-04-17 22:47:18,586 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | raw=FAKE:1.000 rms=0.0000
+2026-04-17 22:47:19,580 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | raw=FAKE:1.000 rms=0.0000
+2026-04-17 22:47:20,586 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | raw=FAKE:1.000 rms=0.0000
+2026-04-17 22:47:21,582 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | raw=FAKE:1.000 rms=0.0000
+2026-04-17 22:47:22,585 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | raw=FAKE:1.000 rms=0.0000
+2026-04-17 22:47:23,346 | INFO | File monitor stopped.
+2026-04-17 22:47:23,678 | INFO | All runtime detectors stopped.
+2026-04-17 22:51:44,852 | INFO | All detectors stopped
+2026-04-17 22:51:44,853 | INFO | File monitor started at: C:\Users\malud\Downloads\working\data\monitored
+2026-04-17 22:51:44,854 | INFO | Live detector started | SR=16000 | block=0.80s
+2026-04-17 22:51:44,854 | INFO | All detectors started
+2026-04-17 22:51:44,854 | INFO | Opening microphone input stream...
+2026-04-17 22:51:45,231 | INFO | Microphone stream active
+2026-04-17 22:51:47,942 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | rms=0.0000 | raw=FAKE:1.000 rms=0.0000 std=0.0000
+2026-04-17 22:51:48,744 | WARNING | Audio status: input overflow
+2026-04-17 22:51:48,765 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | rms=0.0000 | raw=FAKE:1.000 rms=0.0000 std=0.0000
+2026-04-17 22:51:49,569 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | rms=0.0000 | raw=FAKE:1.000 rms=0.0000 std=0.0000
+2026-04-17 22:51:50,369 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | rms=0.0000 | raw=FAKE:1.000 rms=0.0000 std=0.0000
+2026-04-17 22:51:51,171 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | rms=0.0000 | raw=FAKE:1.000 rms=0.0000 std=0.0000
+2026-04-17 22:51:51,970 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | rms=0.0000 | raw=FAKE:1.000 rms=0.0000 std=0.0000
+2026-04-17 22:51:52,771 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | rms=0.0000 | raw=FAKE:1.000 rms=0.0000 std=0.0000
+2026-04-17 22:51:53,862 | INFO | File monitor stopped.
+2026-04-17 22:51:53,862 | INFO | All detectors stopped
+2026-04-17 22:53:02,502 | INFO | All detectors stopped
+2026-04-17 22:53:02,505 | INFO | File monitor started at: C:\Users\malud\Downloads\working\data\monitored
+2026-04-17 22:53:02,507 | INFO | Live detector started | SR=16000 | block=1.00s
+2026-04-17 22:53:02,507 | INFO | All detectors started
+2026-04-17 22:53:02,507 | INFO | Blocksize: 16000 samples
+2026-04-17 22:53:02,510 | INFO | Opening microphone stream...
+2026-04-17 22:53:02,860 | INFO | Microphone stream active - listening for audio...
+2026-04-17 22:53:10,519 | INFO | File monitor stopped.
+2026-04-17 22:53:10,520 | INFO | All detectors stopped
+2026-04-17 23:00:37,419 | INFO | All runtime detectors stopped.
+2026-04-17 23:00:37,421 | INFO | File monitor started at: C:\Users\malud\Downloads\working\data\monitored
+2026-04-17 23:00:37,422 | INFO | Live detector started on microphone.
+2026-04-17 23:00:37,423 | INFO | All runtime detectors started.
+2026-04-17 23:00:40,666 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | raw=FAKE:1.000 rms=0.0000
+2026-04-17 23:00:41,664 | WARNING | Microphone status: input overflow
+2026-04-17 23:00:41,685 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | raw=FAKE:1.000 rms=0.0000
+2026-04-17 23:00:42,677 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | raw=FAKE:1.000 rms=0.0000
+2026-04-17 23:00:43,464 | INFO | File monitor stopped.
+2026-04-17 23:00:43,767 | INFO | All runtime detectors stopped.
+2026-04-17 23:01:54,373 | INFO | All detectors stopped
+2026-04-17 23:01:54,374 | INFO | File monitor started at: C:\Users\malud\Downloads\working\data\monitored
+2026-04-17 23:01:54,375 | INFO | Live detector started | SR=16000 | block=0.80s
+2026-04-17 23:01:54,375 | INFO | Opening microphone input stream...
+2026-04-17 23:01:54,375 | INFO | All detectors started
+2026-04-17 23:01:54,632 | INFO | Microphone stream active
+2026-04-17 23:01:57,279 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | rms=0.0000 | raw=FAKE:1.000 rms=0.0000 std=0.0000
+2026-04-17 23:01:58,097 | WARNING | Audio status: input overflow
+2026-04-17 23:01:58,123 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | rms=0.0000 | raw=FAKE:1.000 rms=0.0000 std=0.0000
+2026-04-17 23:01:58,922 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | rms=0.0000 | raw=FAKE:1.000 rms=0.0000 std=0.0000
+2026-04-17 23:01:59,726 | INFO | LIVE | microphone | label=FAKE | score=1.0000 | conf=1.0000 | rms=0.0000 | raw=FAKE:1.000 rms=0.0000 std=0.0000
+2026-04-17 23:02:00,384 | INFO | File monitor stopped.
+2026-04-17 23:02:00,610 | INFO | All detectors stopped
+2026-04-17 23:03:13,282 | INFO | All detectors stopped
+2026-04-17 23:03:13,283 | INFO | File monitor started at: C:\Users\malud\Downloads\working\data\monitored
+2026-04-17 23:03:13,284 | INFO | Live detector started | SR=16000 | block=1.00s
+2026-04-17 23:03:13,284 | INFO | Blocksize: 16000 samples
+2026-04-17 23:03:13,284 | INFO | Opening microphone stream...
+2026-04-17 23:03:13,284 | INFO | All detectors started
+2026-04-17 23:03:13,540 | INFO | Microphone stream active - listening for audio...
+2026-04-17 23:03:16,292 | INFO | File monitor stopped.
+2026-04-17 23:03:16,657 | INFO | All detectors stopped
+2026-04-17 23:03:19,686 | INFO | All detectors stopped
+2026-04-17 23:03:19,691 | INFO | File monitor started at: C:\Users\malud\Downloads\working\data\monitored
+2026-04-17 23:03:19,693 | INFO | Live detector started | SR=16000 | block=1.00s
+2026-04-17 23:03:19,693 | INFO | Blocksize: 16000 samples
+2026-04-17 23:03:19,693 | INFO | Opening microphone stream...
+2026-04-17 23:03:19,693 | INFO | All detectors started
+2026-04-17 23:03:19,948 | INFO | Microphone stream active - listening for audio...
+2026-04-17 23:03:21,693 | INFO | File monitor stopped.
+2026-04-17 23:03:21,694 | INFO | All detectors stopped
+2026-04-17 23:11:54,054 | INFO | All runtime detectors stopped.
+2026-04-17 23:11:54,056 | INFO | File monitor started at: C:\Users\malud\Downloads\working\data\monitored
+2026-04-17 23:11:54,057 | INFO | Live detector started | SR=16000 | block=1.00s
+2026-04-17 23:11:54,058 | INFO | All runtime detectors started.
+2026-04-17 23:11:54,316 | INFO | Microphone stream active
+2026-04-17 23:12:01,103 | INFO | File monitor stopped.
+2026-04-17 23:12:01,432 | INFO | All runtime detectors stopped.
+2026-04-17 23:12:08,770 | INFO | All runtime detectors stopped.
+2026-04-17 23:12:08,771 | INFO | File monitor started at: C:\Users\malud\Downloads\working\data\monitored
+2026-04-17 23:12:08,772 | INFO | Live detector started | SR=16000 | block=1.00s
+2026-04-17 23:12:08,772 | INFO | All runtime detectors started.
+2026-04-17 23:12:09,101 | INFO | Microphone stream active
+2026-04-17 23:12:10,774 | INFO | File monitor stopped.
+2026-04-17 23:12:10,775 | INFO | All runtime detectors stopped.
+2026-04-17 23:18:01,886 | INFO | All runtime detectors stopped.
+2026-04-17 23:18:01,887 | INFO | File monitor started at: C:\Users\malud\Downloads\working\data\monitored
+2026-04-17 23:18:01,888 | INFO | Live detector started | SR=16000 | block=1.00s
+2026-04-17 23:18:01,888 | INFO | Blocksize: 16000 samples
+2026-04-17 23:18:01,888 | INFO | Opening microphone...
+2026-04-17 23:18:01,888 | INFO | All runtime detectors started.
+2026-04-17 23:18:02,133 | INFO | ✅ Microphone stream active - speak now!
+2026-04-17 23:18:04,148 | INFO | DEBUG: Collected 24000 samples, RMS=0.000015
+2026-04-17 23:18:04,149 | INFO | DEBUG: RMS too low (0.000015), skipping
+2026-04-17 23:18:06,937 | INFO | File monitor stopped.
+2026-04-17 23:18:06,938 | INFO | All runtime detectors stopped.
+2026-04-17 23:29:22,573 | INFO | 🛑 All detectors stopped
+2026-04-17 23:29:22,575 | INFO | File monitor started
+2026-04-17 23:29:22,576 | INFO | 🎤 Live detection started - recording continuously...
+2026-04-17 23:29:22,576 | INFO | Recording 2.0s (32000 samples)...
+2026-04-17 23:29:22,576 | INFO | ✅ All detectors started
+2026-04-17 23:29:25,252 | INFO | ✅ Recording done - RMS=0.000015
+2026-04-17 23:29:25,252 | WARNING | ⚠️ No audio detected (RMS=0.000015)
+2026-04-17 23:29:25,252 | INFO | Recording 2.0s (32000 samples)...
+2026-04-17 23:29:27,750 | INFO | ✅ Recording done - RMS=0.000015
+2026-04-17 23:29:27,750 | WARNING | ⚠️ No audio detected (RMS=0.000015)
+2026-04-17 23:29:27,751 | INFO | 🛑 All detectors stopped
+2026-04-17 23:30:48,830 | INFO | Live detector started on microphone.
+2026-04-17 23:30:54,206 | INFO | Live detector stopped.
+2026-04-17 23:32:59,042 | INFO | Live detector started on microphone.
+2026-04-17 23:33:29,471 | INFO | Live detector stopped.
+2026-04-17 23:56:53,774 | INFO | Live detector started on microphone.
+2026-04-17 23:57:09,475 | INFO | Live detector stopped.
+2026-04-18 00:00:59,866 | INFO | Live detector started on microphone.
+2026-04-18 00:01:08,251 | INFO | Live detector stopped.
+2026-04-18 00:07:16,489 | WARNING | WAV reading failed: Failed to read WAV: , trying librosa...
+2026-04-18 00:07:21,716 | WARNING | WAV reading failed: Failed to read WAV: , trying librosa...
+2026-04-18 00:07:36,871 | ERROR | Librosa failed to read .wav: 
+2026-04-18 00:07:36,871 | ERROR | Error reading file WhatsApp Audio 2025-08-08 at 10.25.46 PM.wav: Could not read audio file: 
+2026-04-18 00:07:36,872 | ERROR | Librosa failed to read .wav: 
+2026-04-18 00:07:36,872 | ERROR | Error reading file WhatsApp Audio 2025-08-08 at 10.25.46 PM.wav: Could not read audio file: 
+2026-04-18 00:07:40,493 | WARNING | WAV reading failed: Failed to read WAV: , trying librosa...
+2026-04-18 00:07:40,495 | ERROR | Librosa failed to read .wav: 
+2026-04-18 00:07:40,495 | ERROR | Error reading file WhatsApp Audio 2025-08-08 at 10.25.46 PM.wav: Could not read audio file: 
+2026-04-18 00:07:55,653 | INFO | 🛑 All detectors stopped
+2026-04-18 00:07:55,654 | INFO | 📁 File monitor started
+2026-04-18 00:07:55,656 | INFO | 🎤 Live detection started
+2026-04-18 00:07:55,656 | INFO | ✅ All detectors started
+2026-04-18 00:07:55,917 | INFO | ✅ Microphone active
+2026-04-18 00:08:00,746 | INFO | 📁 File monitor stopped
+2026-04-18 00:08:01,022 | INFO | 🛑 All detectors stopped
+2026-04-18 00:48:45,220 | INFO | Live detection started
+2026-04-18 00:48:48,797 | INFO | All detectors stopped
+2026-04-18 00:48:57,513 | INFO | File monitor started at: C:\Users\malud\Downloads\working\data\monitored
+2026-04-18 00:48:57,514 | INFO | File monitor stopped
